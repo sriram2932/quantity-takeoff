@@ -1,0 +1,26 @@
+id,description,trade,unit,quantity,rate_sgd,amount_sgd
+QT-01,"Bulk excavation to formation level, cart away loose",Earthworks,m3,972.00,28.00,27216.00
+QT-02,"Trench excavation for external drainage, battered sides",Earthworks,m3,87.48,34.00,2974.32
+QT-03,Bored piles 600 mm diameter,Substructure,m3,488.58,420.00,205203.81
+QT-04,"Pile caps, grade 35 concrete",Substructure,m3,138.24,185.00,25574.40
+QT-05,"Ground beams, grade 35 concrete",Substructure,m3,60.48,185.00,11188.80
+QT-06,Ground floor slab 200 mm thick,Substructure,m3,129.60,185.00,23976.00
+QT-07,"Columns 450 x 450, all floors",Superstructure,m3,62.21,210.00,13063.68
+QT-08,"Suspended slabs 225 mm thick, including roof",Superstructure,m3,583.20,195.00,113724.00
+QT-09,"Suspended beams, all floors",Superstructure,m3,241.92,210.00,50803.20
+QT-10,Lift and stair core walls 200 mm thick,Superstructure,m3,170.48,215.00,36653.20
+QT-11,Reinforcement to suspended slabs,Superstructure,kg,61236.00,1.85,113286.60
+QT-12,Reinforcement to columns,Superstructure,kg,9953.28,1.85,18413.57
+QT-13,Formwork to slab soffits,Superstructure,m2,2592.00,42.00,108864.00
+QT-14,"External block walls, less windows and doors",Walls,m2,1056.80,98.00,103566.40
+QT-15,"Internal partition walls, less door openings",Walls,m2,1978.00,72.00,142416.00
+QT-16,Floor tiles to units,Finishes,m2,1512.00,88.00,133056.00
+QT-17,"Wall tiles to bathrooms, less door opening",Finishes,m2,1359.36,92.00,125061.12
+QT-18,"Paint to unit walls, less openings",Finishes,m2,4531.20,14.00,63436.80
+QT-19,Skirting to units,Finishes,m,1632.00,18.00,29376.00
+QT-20,Ceiling to units,Finishes,m2,2949.12,38.00,112066.56
+QT-21,"Timber doors, supplied and fixed",Joinery,no,144.00,650.00,93600.00
+QT-22,"Aluminium windows, supplied and fixed",Joinery,no,192.00,780.00,149760.00
+QT-23,Roof waterproofing membrane,Roofing,m2,648.00,65.00,42120.00
+QT-24,External drainage pipe 225 mm,External works,m,108.00,95.00,10260.00
+QT-25,Precast kerb to car park,External works,m,86.00,55.00,4730.00
